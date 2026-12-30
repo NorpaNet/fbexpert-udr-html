@@ -1,0 +1,18 @@
+# .NET / NativeAOT
+bin/
+obj/
+publish/
+artifacts/
+TestResults/
+*.user
+*.suo
+*.log
+
+# IDE
+.vs/
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
